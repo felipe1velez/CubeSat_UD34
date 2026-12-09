@@ -21,7 +21,7 @@ Este repositorio contiene el desarrollo detallado del **Subsistema de Potencia y
 
 ## Integrantes y Herramientas
 * **Integrante(s):** Duván Felipe Vélez Restrepo (`@felipe1velez`)
-* **Herramienta EDA:** Altium Designer (con bibliotecas integradas de *Manufacturer Part Search* y gestión de BOM).
+* **Herramienta EDA:** Altium Designer 24.x (verificar compilación exacta en `Help → About`, con *Manufacturer Part Search* y gestión de BOM).
 * **Control de Versiones:** Git / GitHub (`https://github.com/felipe1velez/CubeSat_UD34`).
 
 ---
@@ -35,12 +35,12 @@ CubeSat_UD34/
 ├── Practica_3/                                # Requisitos, especificaciones, arquitectura y presupuestos
 │   ├── Informe_P3_CubeSat_UD34.pdf
 │   ├── Presupuestos_Matrices_CubeSat_UD34.xlsx
-│   └── Diagramas_Editables/
+│   ├── diagrama_cubesat_ud34.png
+│   └── arquitectura_3pcb.png
 ├── Practica_4/                                # Diseño electrónico detallado y captura esquemática (PCB 1)
 │   ├── Altium_EPS_P4/                         # Proyecto nativo (.PrjPcb), hojas (.SchDoc) y librerías (.SchLib/.PcbLib)
-│   ├── Esquematicos_PCB1_EPS_P4.pdf           # Esquemáticos jerárquicos exportados en PDF
-│   ├── BOM_CubeSat_UD34_PCB1_EPS.xlsx         # Lista de materiales exportada desde Altium
-│   ├── Matriz_Restricciones_Costos_P4.xlsx    # Matriz de restricciones PCB y análisis de costos (10, 100, 1000 uds.)
+│   ├── PDF Esquematicos CubeSat_UD34.pdf      # Esquemáticos jerárquicos exportados en PDF
+│   ├── CubeSat_UD34_BOM_Excel.xlsx            # Lista de materiales y costos (10, 100, 1000 uds.)
 │   ├── Evidencia_ERC_P4.png                   # Captura de validación eléctrica sin errores
 │   └── Informe_P4_CubeSat_UD34.pdf
 └── Practica_5/                                # Diseño físico PCB (_asistida y _auto), Draftsman y fabricación
